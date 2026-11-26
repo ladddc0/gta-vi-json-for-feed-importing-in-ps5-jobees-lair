@@ -1,17 +1,13 @@
 {
   "version": 1,
+  "name": "Grand Theft Auto VI",
   "games": [
     {
+      "id": "PPSA38500",
       "title": "Grand Theft Auto VI",
-      "title_id": "PPSA38500",
-      "format": "exfat",
-      "size": "212GB",
-      "sources": [
-        {
-          "url": "https:\\ffdl.cybar.to/pxuv4cqoz9mj",
-          "name": "EP1004-PPSA38500_00-GRANDTHEFTAUTO00-A0102-V0102.pkg"
-        }
+      "releases": [
+        { "url": "https:\\ffdl.cybar.to/pxuv4cqoz9mj", "sizeBytes": 212600881152, "version": "1.02" }
       ]
     }
   ]
-}   
+}
