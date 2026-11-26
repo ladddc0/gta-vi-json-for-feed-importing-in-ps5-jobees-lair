@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "id": "grand-theft-auto-vi",
+      "title": "Grand Theft Auto VI",
+      "title_id": "PPSA38500",
+      "kind": "game",
+      "platform": "ps5",
+      "format": "fpkg",
+      "size": "212GB",
+      "region": "EUR",
+      "firmware": "13.60",
+      "files": [
+        {
+          "url": "https:\\ffdl.cybar.to/pxuv4cqoz9mj",
+          "name": "EP1004-PPSA38500_00-GRANDTHEFTAUTO00-A0102-V0102.pkg"
+        }
+      ],
+      "source_sets": [
+        {
+          "host": "ffdl.cybar.to",
+          "files": [
+            {
+              "url": "https:\\ffdl.cybar.to/pxuv4cqoz9mj",
+              "name": "EP1004-PPSA38500_00-GRANDTHEFTAUTO00-A0102-V0102.pkg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}   
