@@ -1,0 +1,32 @@
+
+{
+  "version": 1,
+  "name": "Grand Theft Auto VI",
+  "games": [
+    {
+      "id": "PPSA38500",
+      "title": "Grand Theft Auto VI",
+      "platform": "ps5",
+      "developer": "Rockstar Games",
+      "publisher": "Rockstar Games",
+      "releaseDate": "2026-11-19",
+      "genres": ["Action", "Adventure", "Open World", "Crime", "Third-Person"],
+      "sizeGb": 198,
+      "art": {
+        "cover": "https://raw.githubusercontent.com/ladddc0/gta-vi-json-for-feed-importing-in-ps5-jobees-lair/main/cover.jpg",
+        "hero": "https://raw.githubusercontent.com/ladddc0/gta-vi-json-for-feed-importing-in-ps5-jobees-lair/main/hero.jpg",
+        "tint": "#F5A0C8"
+      },
+      "summary": "game",
+      "releases": [
+        {
+          "url": "https:\\ffdl.cybar.to/pxuv4cqoz9mj",
+          "filename": "EP1004-PPSA38500_00-GRANDTHEFTAUTO00-A0102-V0102.pkg",
+          "format": "pkg",
+          "sizeBytes": 212600881152,
+          "version": "1.00"
+        }
+      ]
+    }
+  ]
+}
